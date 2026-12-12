@@ -41,8 +41,6 @@ MONGO_DB_NAME=SwimStats
 
 Replace the example values with your own database credentials and connection string.
 
-**Do not upload your `.env` file to GitHub.**
-
 ### 6. Run the Application
 
 Activate your Python environment, then run:
