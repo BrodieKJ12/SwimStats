@@ -19,13 +19,13 @@ Insert the sample documents described in mongodb_setup.md. Create the indexes de
 
 Create a .env file in the project folder with the following variables:
 
-  DB_HOST=localhost
-  DB_PORT=3306
-  DB_USER=your_mysql_username
-  DB_PASSWORD=your_mysql_password
-  DB_NAME=SwimStats
+  DB_HOST=localhost,
+  DB_PORT=3306,
+  DB_USER=your_mysql_username,
+  DB_PASSWORD=your_mysql_password,
+  DB_NAME=SwimStats,
 
-  MONGO_URI=your_mongodb_connection_string
+  MONGO_URI=your_mongodb_connection_string,
   MONGO_DB_NAME=SwimStats
 
 
