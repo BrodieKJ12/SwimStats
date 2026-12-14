@@ -1,62 +1,57 @@
-### 1. Clone the Repository
+1. Clone the Repository
 
-Clone the GitHub repository and open the project folder.
+  Clone the GitHub repository and open the project folder.
 
-### 2. Install Dependencies
+2. Install Dependencies
 
-Install the required Python packages:
+  Install the required Python packages:
 
+    pip install -r requirements.txt
 
-pip install -r requirements.txt
+3. Set Up MySQL
 
+  1. Open MySQL Workbench.
+  2. Run setup.sql to create the SwimStats database, tables, and sample data.
+  3. Make sure MySQL is running.
 
-### 3. Set Up MySQL
+4. Set Up MongoDB
 
-1. Open MySQL Workbench.
-2. Run setup.sql to create the SwimStats database, tables, and sample data.
-3. Make sure MySQL is running.
+  1. Create a MongoDB Atlas cluster.
+  2. Create a database named SwimStats.
+  3. Create the Training_Logs and Race_Analyses collections.
+  4. Insert the sample documents described in mongodb_setup.md.
+  5. Create the indexes described in mongodb_setup.md.
 
-### 4. Set Up MongoDB
+5. Configure Environment Variables
 
-1. Create a MongoDB Atlas cluster.
-2. Create a database named SwimStats.
-3. Create the Training_Logs and Race_Analyses collections.
-4. Insert the sample documents described in mongodb_setup.md.
-5. Create the indexes described in mongodb_setup.md.
+  Create a .env file in the project folder with the following variables:
 
-### 5. Configure Environment Variables
+    DB_HOST=localhost
+    DB_PORT=3306
+    DB_USER=your_mysql_username
+    DB_PASSWORD=your_mysql_password
+    DB_NAME=SwimStats
 
-Create a .env file in the project folder with the following variables:
-
-
-DB_HOST=localhost
-DB_PORT=3306
-DB_USER=your_mysql_username
-DB_PASSWORD=your_mysql_password
-DB_NAME=SwimStats
-
-MONGO_URI=your_mongodb_connection_string
-MONGO_DB_NAME=SwimStats
+    MONGO_URI=your_mongodb_connection_string
+    MONGO_DB_NAME=SwimStats
 
 
-Replace the example values with your own database credentials and connection string.
+  Replace the example values with your own database credentials and connection string.
 
-### 6. Run the Application
+6. Run the Application
 
-Activate your Python environment, then run:
+  Activate your Python environment, then run:
 
+    python -m streamlit run app.py
 
-python -m streamlit run app.py
+  Streamlit will open SwimStats in your web browser.
 
+MongoDB Index Testing
 
-Streamlit will open SwimStats in your web browser.
+  The file test_mongodb.py contains queries that use MongoDB's explain command with execution statistics to demonstrate index usage.
 
-## MongoDB Index Testing
-
-The file test_mongodb.py contains queries that use MongoDB's explain command with execution statistics to demonstrate index usage.
-
-Run the tests with:
+  Run the tests with:
 
 
-python test_mongodb.py
+    python test_mongodb.py
 
