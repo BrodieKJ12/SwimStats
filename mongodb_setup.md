@@ -189,7 +189,7 @@ Results:
 | Training_Logs | 2 | 2 | 2 |
 | Race_Analyses | 1 | 1 | 1 |
 
-Both queries used their respective indexes, confirmed by the `IXSCAN` stage in the query plans.
+Both queries used their respective indexes, confirmed by the IXSCAN stage in the query plans.
 
 6. Design Choice and Tradeoff
 
