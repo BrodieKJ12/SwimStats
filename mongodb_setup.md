@@ -25,12 +25,10 @@ Each document contains:
 
 Three sample documents were inserted for swimmers 1 and 2.
 
-### Sample Documents
+Sample Documents:
 
-The following documents were inserted into the `Training_Logs` collection.
-
-**Document 1**
-```json
+Document 1
+json
 {
   "swimmer_id": 1,
   "workout_date": "2026-12-05",
@@ -51,10 +49,10 @@ The following documents were inserted into the `Training_Logs` collection.
   ],
   "notes": "Focused on maintaining consistent pace."
 }
-```
 
-**Document 2**
-```json
+
+Document 2
+json
 {
   "swimmer_id": 2,
   "workout_date": "2026-12-06",
@@ -75,10 +73,10 @@ The following documents were inserted into the `Training_Logs` collection.
   ],
   "notes": "Focused on improving transitions between strokes."
 }
-```
 
-**Document 3**
-```json
+
+Document 3
+json
 {
   "swimmer_id": 1,
   "workout_date": "2026-12-08",
@@ -99,7 +97,7 @@ The following documents were inserted into the `Training_Logs` collection.
   ],
   "notes": "Worked on endurance and holding a consistent pace."
 }
-```
+
 
 3. Race_Analyses Collection
 
@@ -116,12 +114,10 @@ Each document contains:
 
 Two sample documents were inserted for swimmers 1 and 2.
 
-### Sample Documents
+Sample Documents:
 
-The following documents were inserted into the `Race_Analyses` collection.
-
-**Document 1**
-```json
+Document 1
+json
 {
   "swimmer_id": 1,
   "result_id": 2,
@@ -136,10 +132,10 @@ The following documents were inserted into the `Race_Analyses` collection.
   ],
   "personal_notes": "Focus on maintaining stroke rate during the final 25 yards."
 }
-```
 
-**Document 2**
-```json
+
+Document 2
+json
 {
   "swimmer_id": 2,
   "result_id": 5,
@@ -154,7 +150,7 @@ The following documents were inserted into the `Race_Analyses` collection.
   ],
   "personal_notes": "Work on maintaining speed and reducing fatigue near the end of the race."
 }
-```
+
 
 4. Indexes
 
@@ -184,7 +180,7 @@ This index supports retrieving a specific race analysis using a swimmer ID and r
 
 5. Index Performance Testing
 
-MongoDB's `explain` command with `executionStats` was used to verify index usage.
+MongoDB's explain command with executionStats was used to verify index usage.
 
 Results:
 
