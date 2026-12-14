@@ -13,7 +13,7 @@ pip install -r requirements.txt
 ### 3. Set Up MySQL
 
 1. Open MySQL Workbench.
-2. Run `setup.sql` to create the SwimStats database, tables, and sample data.
+2. Run setup.sql to create the SwimStats database, tables, and sample data.
 3. Make sure MySQL is running.
 
 ### 4. Set Up MongoDB
